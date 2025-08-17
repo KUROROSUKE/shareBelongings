@@ -1,0 +1,49 @@
+/* ブロック背景色 */
+#shared_section {
+  background-color: #c8e6c9; /* 緑系 */
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+
+#local_section {
+  background-color: #fff9c4; /* 黄系 */
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* 各リスト項目 */
+#shared_list > div,
+#local_list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin: 4px 0;
+}
+
+/* テキスト */
+#shared_list p,
+#local_list p {
+  margin: 0;
+  flex: 1;
+}
+
+/* 削除ボタン */
+#shared_list button,
+#local_list button {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border: none;
+  background-color: #f44336;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#shared_list button:hover,
+#local_list button:hover {
+  background-color: #d32f2f;
+}
